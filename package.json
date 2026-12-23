@@ -1,0 +1,13 @@
+{
+  "name": "duels",
+  "private": true,
+  "packageManager": "pnpm@9.15.0",
+  "engines": { "node": ">=20" },
+  "scripts": {
+    "dev": "pnpm --parallel --filter @duels/server --filter @duels/client dev",
+    "build": "pnpm --filter @duels/client build && pnpm --filter @duels/server build",
+    "start": "pnpm --filter @duels/server start",
+    "test": "pnpm -r test",
+    "typecheck": "pnpm -r typecheck"
+  }
+}
